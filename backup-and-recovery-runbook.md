@@ -39,8 +39,9 @@ All critical systems, servers, and data repositories.
 |----------|---------|-------------|
 | NIST 800-53 | CP-9 | Backup of information and system state. |
 | NIST 800-53 | CP-10 | System recovery and restoration. |
-| NIST 800-53 | SI-13 | Monitoring backup integrity. |
-| NIST CSF | PR.IP-4 | Backups of information are maintained and tested. |
-| NIST CSF | PR.IP-9 | Response and recovery plans are executed. |
-| CIS Controls | 11.2 | Perform automated backups. |
-| CIS Controls | 11.3 | Protect and test backup data. |
+| NIST 800-53 | CP-9(1) | Testing backups for reliability and integrity. |
+| NIST CSF 2.0 | PR.DS-11 | Backups are created, protected, maintained, and tested. |
+| NIST CSF 2.0 | RC.RP-05 | Systems are restored and normal operation is confirmed. |
+| CIS Controls v8 | 11.2 | Perform automated backups. |
+| CIS Controls v8 | 11.3 | Protect recovery data. |
+| CIS Controls v8 | 11.5 | Test data recovery. |

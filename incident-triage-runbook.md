@@ -45,8 +45,8 @@ Applies to all user-reported incidents, system alerts, and observed suspicious a
 | NIST 800-53 | IR-4 | Incident handling and triage. |
 | NIST 800-53 | IR-5 | Incident monitoring. |
 | NIST 800-53 | AU-6 | Log review and analysis during triage. |
-| NIST CSF | DE.CM-1 | Detection of anomalous activity. |
-| NIST CSF | DE.AE-2 | Triage events to understand attack scope. |
-| NIST CSF | RS.AN-1 | Analyze notifications from detection systems. |
-| CIS Controls | 17.4 | Conduct incident analysis. |
-| CIS Controls | 17.5 | Maintain incident logs and documentation. |
+| NIST CSF 2.0 | DE.CM-01 | Networks are monitored for potentially adverse events. |
+| NIST CSF 2.0 | DE.AE-02 | Potentially adverse events are analyzed. |
+| NIST CSF 2.0 | RS.MA-02 | Incident reports are triaged and validated. |
+| CIS Controls v8 | 17.4 | Establish and maintain an incident response process. |
+| CIS Controls v8 | 17.9 | Set thresholds that separate incidents from events. |

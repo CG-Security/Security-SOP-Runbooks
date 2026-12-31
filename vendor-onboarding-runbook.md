@@ -43,8 +43,8 @@ All third-party providers handling internal or customer data.
 |----------|---------|-------------|
 | NIST 800-53 | SA-9 | External system and service provider risk management. |
 | NIST 800-53 | SR-3 | Supply chain risk management processes. |
-| NIST 800-53 | SR-5 | Assess supplier security documentation and controls. |
-| NIST CSF | ID.SC-3 | Suppliers and third-party partners are evaluated for risk. |
-| NIST CSF | ID.SC-4 | Supply chain processes are monitored. |
-| CIS Controls | 15.1 | Establish third-party security requirements. |
-| CIS Controls | 15.4 | Assess service provider compliance. |
+| NIST 800-53 | SR-6 | Supplier assessments and reviews. |
+| NIST CSF 2.0 | GV.SC-06 | Due diligence is done before a supplier relationship begins. |
+| NIST CSF 2.0 | GV.SC-07 | Supplier risks are recorded, assessed, and monitored. |
+| CIS Controls v8 | 15.4 | Include security requirements in service provider contracts. |
+| CIS Controls v8 | 15.5 | Assess service providers. |

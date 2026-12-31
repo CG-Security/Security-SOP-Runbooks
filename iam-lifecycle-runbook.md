@@ -57,9 +57,11 @@ Covers all user accounts, administrator accounts, and service accounts.
 |----------|---------|-------------|
 | NIST 800-53 | AC-2 | Account creation, modification, disabling, and removal. |
 | NIST 800-53 | IA-4 | Identifier management. |
-| NIST 800-53 | IA-5 | Authenticator management, password requirements, MFA. |
-| NIST CSF | PR.AC-1 | Identities and credentials are provisioned and managed. |
-| NIST CSF | PR.AC-3 | Remote access and privileged account enforcement. |
-| NIST CSF | PR.AC-5 | Network integrity and boundary protections. |
-| CIS Controls | 5.2 | Establish and maintain an inventory of accounts. |
-| CIS Controls | 6.2 | Ensure MFA is enforced for user access. |
+| NIST 800-53 | IA-5 | Authenticator management, including passwords. |
+| NIST 800-53 | IA-2 | User identification and authentication, including MFA. |
+| NIST CSF 2.0 | PR.AA-01 | Identities and credentials are managed. |
+| NIST CSF 2.0 | PR.AA-03 | Users are authenticated. |
+| NIST CSF 2.0 | PR.AA-05 | Access permissions are managed using least privilege. |
+| CIS Controls v8 | 5.1 | Establish and maintain an inventory of accounts. |
+| CIS Controls v8 | 6.2 | Revoke access through a defined process. |
+| CIS Controls v8 | 6.3 | Require MFA for externally exposed applications. |

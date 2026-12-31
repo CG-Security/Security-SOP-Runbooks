@@ -37,9 +37,9 @@ All vendor relationships being terminated.
 
 | Framework | Control | Description |
 |----------|---------|-------------|
-| NIST 800-53 | SA-9(2) | Termination of system and service provider relationships. |
+| NIST 800-53 | SA-9 | Oversight of external system services. |
 | NIST 800-53 | MP-6 | Media sanitization and data deletion. |
-| NIST 800-53 | AC-2(8) | Removal of system access when no longer needed. |
-| NIST CSF | ID.SC-4 | Termination processes for third-party services. |
-| CIS Controls | 15.5 | Ensure proper offboarding of service providers. |
-| CIS Controls | 6.6 | Remove accounts and credentials after use. |
+| NIST 800-53 | AC-2(3) | Disable accounts when no longer needed. |
+| NIST CSF 2.0 | GV.SC-10 | Supply chain plans cover what happens after a relationship ends. |
+| CIS Controls v8 | 15.7 | Securely decommission service providers. |
+| CIS Controls v8 | 6.2 | Revoke access through a defined process. |

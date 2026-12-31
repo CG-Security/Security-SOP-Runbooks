@@ -119,10 +119,10 @@ If gaps are detected:
 |----------|---------|-------------|
 | NIST 800-53 | AU-2 | Audit event logging. |
 | NIST 800-53 | AU-6 | Review and analysis of audit logs. |
-| NIST 800-53 | AU-12 | Log retention and protection. |
+| NIST 800-53 | AU-11 | Audit record retention. |
 | NIST 800-53 | SI-4 | Monitoring for suspicious activity. |
-| NIST CSF | DE.CM-1 | Activity is monitored to detect anomalies. |
-| NIST CSF | DE.CM-7 | Monitoring for unauthorized access. |
-| CIS Controls | 8.2 | Collect audit logs. |
-| CIS Controls | 8.5 | Centralize log management. |
-| CIS Controls | 6.3 | Monitor administrative activity. |
+| NIST CSF 2.0 | DE.CM-01 | Networks are monitored for potentially adverse events. |
+| NIST CSF 2.0 | DE.CM-03 | User activity and technology usage are monitored. |
+| CIS Controls v8 | 8.2 | Collect audit logs. |
+| CIS Controls v8 | 8.9 | Centralize audit logs. |
+| CIS Controls v8 | 8.11 | Review audit logs for anomalies. |
